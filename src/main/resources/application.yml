@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: rikkeipay-mdc-tracing
+
+server:
+  port: 8080
+
+logging:
+  config: classpath:logback-spring.xml
